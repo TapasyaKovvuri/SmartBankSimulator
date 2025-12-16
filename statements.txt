@@ -1,0 +1,9 @@
+
+
+===== MONTH-END STATEMENT =====
+Date       : 2025-12-16
+Account No : 2500031137
+Holder     : Tapasya Kovvuri
+Balance    : 22073.333333333332
+==============================
+
